@@ -1,8 +1,8 @@
 {
-  "enabled": false,
-  "id": "ad_now_2025_12_17_479",
+  "enabled": true,
+  "id": "ad_now_2025_12_17_480",
   "imageUrl": "https://raw.githubusercontent.com/polzafre/polza-updates/main/banner.png",
-  "clickUrl": "https://t.me/PolzaIPTV/64",
+  "clickUrl": "https://t.me/PolzaIPTV/72",
     "openButtonText": "УЧАСТВОВАТЬ",
   "skipButtonText": "Пропустить",
   "startAtEpochMs": 0,
